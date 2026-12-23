@@ -111,9 +111,9 @@ int main() {
 
 <br><br>
 
-**📊 Data Science**
+**📊 librarys**
 <br>
-<img src="./assets/icon/jupyter.png" height="120"/>
+<img src="./assets/icon/LangChain.png" height="120"/>
 <img src="./assets/icon/numpy.png" height="120"/>
 <img src="./assets/icon/pandas.png" height="120"/>
 <img src="./assets/icon/matplotlib.png" height="120"/>
@@ -128,6 +128,7 @@ int main() {
 
 **🔧 Tools & Platforms**
 <br>
+<img src="./assets/icon/jupyter.png" height="120"/>
 <img src="./assets/icon/git.png" height="120"/>
 <img src="./assets/icon/github.png" height="120"/>
 <img src="./assets/icon/vscode.png" height="120"/>
